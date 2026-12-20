@@ -1,6 +1,6 @@
 # Promouvoir en prod à la main, hors release (la voie normale : publier une release, workflow publier) : bouton
-# Actions → promouvoir → Run workflow. Sans version : PR qui recopie dans deploy/hello/prod exactement l'image de
-# deploy/hello/dev sur main (même tag, même digest : jamais d'image reconstruite pour la prod). Avec une version
+# Actions → promouvoir → Run workflow. Sans version : PR qui recopie dans deploy/essaip2b/prod exactement l'image de
+# deploy/essaip2b/dev sur main (même tag, même digest : jamais d'image reconstruite pour la prod). Avec une version
 # publiée (ex. v1.4.0) : PR qui remet en prod l'image de cette release (retour arrière). Fusionner cette PR = déployer
 # en prod ; le workflow fumee la vérifie. Identifiant : comme livrer.yml (ADR-063 : GITHUB_TOKEN et approbation de la
 # CI de la PR par le job approuver ; repli : GitHub App).
@@ -27,7 +27,7 @@ jobs:
       pull-requests: write # PR (sans App)
       packages: read # digest de l'image d'une version
     env:
-      APP: hello
+      APP: essaip2b
     outputs:
       url: ${{ steps.pr.outputs.url }}
       sha: ${{ steps.pr.outputs.sha }}

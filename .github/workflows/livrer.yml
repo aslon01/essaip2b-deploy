@@ -34,7 +34,7 @@ concurrency:
   group: livrer
   cancel-in-progress: false # une livraison à la fois ; une en attente remplacée par une plus récente est annulée
 env:
-  APP: hello
+  APP: essaip2b
 jobs:
   tests:
     name: tests

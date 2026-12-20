@@ -24,7 +24,7 @@ url() { # url <app> <env>
   else echo "https://$1.alson-lab.fr/health"; fi
 }
 tag() { sed -nE 's/^ +newTag: *([^ #]+).*/\1/p' "deploy/$1/$2/kustomization.yaml" 2>/dev/null | head -1; }
-# Image de la page d'exemple du modèle (deploy/hello) : elle n'a pas de /health, il n'y a donc rien à lui demander.
+# Image de la page d'exemple du modèle (deploy/essaip2b) : elle n'a pas de /health, il n'y a donc rien à lui demander.
 EXEMPLE="ghcr.io/nginx/nginx-unprivileged"
 nom() { sed -nE 's/^ +newName: *([^ #]+).*/\1/p' "deploy/$1/$2/kustomization.yaml" 2>/dev/null | head -1; }
 sans_exemple() { # filtre de couples « app env » : retire ceux qui servent la page d'exemple, notice sur stderr
