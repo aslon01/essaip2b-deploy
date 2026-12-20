@@ -25,7 +25,7 @@ concurrency:
   group: publier
   cancel-in-progress: false
 env:
-  APP: hello
+  APP: essaip2b
 jobs:
   verification:
     name: vérification de la version

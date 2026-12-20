@@ -9,4 +9,4 @@ jobs:
     # Épinglé par SHA. PR DEPENDABOT : elle change ce SHA à chaque version du kit ; fusionnez-la quand elle est verte.
     uses: aslon/homelab-tenant-kit/.github/workflows/verifier.yml@96b47d5f41703a1188f41ff3efdddda2ca74c49a # v1.14.1
     with:
-      team: monprojet
+      team: essaip2b

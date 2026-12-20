@@ -31,7 +31,7 @@ def page(hote: str) -> bytes:
 
 
 class Gestionnaire(BaseHTTPRequestHandler):
-    server_version = "hello"
+    server_version = "essaip2b"
     sys_version = ""
 
     def do_GET(self) -> None:  # noqa: N802 (nom imposé par http.server)
@@ -58,7 +58,7 @@ def main() -> None:
     port = int(os.environ.get("PORT", "8080"))
     serveur = ThreadingHTTPServer(("0.0.0.0", port), Gestionnaire)  # noqa: S104 (écoute de tout le pod)
     signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))  # arrêt immédiat et propre
-    print(f"hello {VERSION} : écoute sur le port {port}", flush=True)
+    print(f"essaip2b {VERSION} : écoute sur le port {port}", flush=True)
     serveur.serve_forever()
 
 
